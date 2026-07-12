@@ -1,0 +1,16 @@
+# Dependency directories
+node_modules/
+
+# Local databases
+*.db
+*.db-journal
+
+# Automated backups
+backups/
+
+# Environment configurations
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
